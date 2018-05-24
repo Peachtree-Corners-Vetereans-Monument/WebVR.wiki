@@ -34,40 +34,15 @@ and contributions!
 
 # Contribute Code to A-Frame
 
-[aframe]: https://github.com/Peachtree-Corners-Vetereans-Monument/WebVR/
-
 1. Have a [GitHub account](https://github.com/join) with [SSH keys][ssh] set up.
-2. [Fork](https://github.com/aframevr/aframe/fork) the repository on GitHub.
+2. [Fork](https://github.com/Peachtree-Corners-Vetereans-Monument/WebVR/fork) the repository on GitHub.
 3. Clone your fork of the repository locally (i.e., `git clone git@github.com:yourusername/aframe`).
 4. Run `npm install` to get dependencies and `npm run dev` to serve the test examples.
 5. Create a branch to work in (i.e., `git checkout -b mybranch`).
 6. Make changes to your fork of the repository, commit them, and push them (i.e., `git add -A . && git commit -m 'My Changes (fixes #1234)' && git push origin mybranch`).
 7. If necessary, write [unit tests](tests/) ([guide][testing-guide]) and run with `npm test`.
-8. [Submit a pull request][pr] to the master branch. If you head to the [A-Frame repository][aframe] after running `git push` from earlier, you should see a pop up to submit a pull request.
+8. [Submit a pull request][pr] to the master branch. If you head to the [master repository](https://github.com/Peachtree-Corners-Vetereans-Monument/WebVR/wiki/Home/_edit) after running `git push` from earlier, you should see a pop up to submit a pull request.
 9. [Address review comments](http://stackoverflow.com/questions/9790448/how-to-update-a-pull-request) if any.
-
-# Share your Work
-
-1. Create something awesome like a scene, a component, or a shader.
-2. Publish your work to Github (and GitHub pages) so everyone can learn from your work.
-3. Share it on [Slack](https://aframevr-slack.herokuapp.com), Twitter, or the [awesome-aframe repository](https://github.com/aframevr/awesome-aframe).
-4. Let us know about it so we can feature it on our blog: [A Week of A-Frame](https://aframe.io/blog/).
-4. For bonus points, write and publish a case study to explain how you built it.
-
-# Update Documentation
-
-If you catch a typo or error in the documentation, we'd greatly appreciate a
-pull request.
-
-1. Go to the bottom of the documentation page on `aframe.io` you wish to update.
-2. Click *Edit Page* GitHub button.
-3. Edit the documentation through GitHub's text editor.
-4. Prepend the commit message with `[docs]`.
-5. We will merge the pull request and cherry-pick it onto documentation
-branches for older versions if necessary.
-
-You can also do `npm run docs` within the A-Frame project to start a local live
-server for watching and serving documentation.
 
 # Help Your Fellow Developers
 
