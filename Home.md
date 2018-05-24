@@ -48,7 +48,7 @@ and contributions!
 
 ## On Slack
 
-1. [Invite yourself](https://aframevr-slack.herokuapp.com/) to the A-Frame Slack channel.
+1. [Invite yourself](https://pcvma.slack.com/) to our Slack channel.
 2. Help answer questions that people might have and welcome new people.
 
 ## On GitHub
