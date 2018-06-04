@@ -32,7 +32,7 @@ and contributions!
 3. Describe the problem in detail (i.e., what happened and what you expected would happen).
 4. If possible, provide a small test case with [CodePen](http://codepen.io), a link to your application, and/or a screenshot. You can fork this [sample pen](http://codepen.io/anon/pen/KVWpbb).
 
-# Contribute Code to A-Frame
+# Contribute Code
 
 1. Have a [GitHub account](https://github.com/join) with [SSH keys][ssh] set up.
 2. [Fork](https://github.com/Peachtree-Corners-Vetereans-Monument/WebVR/fork) the repository on GitHub.
