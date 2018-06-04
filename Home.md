@@ -1,3 +1,7 @@
+# Welcome
+
+Welcome to the development home for the Peachtree Corners Veterans Monument WebVR experience. The development team is staffed by a rag-tag team of STEM oriented high school students from 5 area high schools.  Part time mentorship is provided by a team of local professionals who live and work in Technology Park, in Peachtree Corners, GA. 
+
 ## Core Team
 
 * Stephen Dunlap - Senior, Wesleyan School
